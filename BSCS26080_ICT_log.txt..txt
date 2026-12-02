@@ -1,0 +1,29 @@
+TASK 1-7:
+
+first we open the code given to us in colab notebook,and then run the code which let us select the pdf text file .
+We also login to different wesites to get required api keys
+We also made github repo.
+
+TASK 7:
+
+After that we put the chunk size and chunk overlap according to the lab requirments, along with API key and ID (cloud flare).
+In the next code we change the index name with our roll no.and add pinecone API key and run the code.
+
+TASK 8:
+
+In the next code boxes we donot need to change anything except add the API keyfor groq and add system prompt.efore 
+before going to give a interface to bot we add and run this command:
+          index = pc.Index("bscs26080-chunk200")
+and then run the chatbot and ask the question related to uploaded pdf
+
+TASK 9:
+
+WE HAVE TO REPEAT THIS PROCESS WITH 3 CHUNKS :200/20 , 500/50 , 1000/10
+
+TASK 10:
+
+we have to check RAG model with the same question but different chunks.
+
+
+EVERYTIME WE HAVE TO DIFFERENT API KEY BECAUSE ONE ROUND USES 6.35K TOKEN OUTOF 10K TOKENS.(ONLY FOR CLOUD FLARE)
+OTHERWISE WE HAVE TO WAIT FOR LIMIT TO RESET.
